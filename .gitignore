@@ -1,0 +1,9 @@
+config.md
+.env
+*.wav
+*.mp4
+*.mov
+*.m4a
+node_modules/
+venv/
+.venv/
